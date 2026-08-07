@@ -315,7 +315,7 @@
     let newImage = null;
     try {
       if (selectedImageFile) newImage = await uploadImage(selectedImageFile);
-      const publishedAt = status === "published" ? new Date(`${date}T12:00:00`).toISOString() : null;
+      const publishedAt = status === "published" ? new Date(`${date}T00:00:00`).toISOString() : null;
       const payload = {
         title,
         summary,
