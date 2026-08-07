@@ -50,7 +50,7 @@ body.news-admin-open .public-news-section{display:none}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:#3978e0;box-shadow:0 0 0 4px rgba(57,120,224,.10)}
 .field textarea{min-height:155px;resize:vertical}
 .upload-row{display:grid;grid-template-columns:160px 1fr;gap:14px;align-items:stretch}
-.upload-preview{height:136px;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#dce9ff,#ffe2c9);display:grid;place-items:center;color:#526581;font-size:12px;text-align:center;border:1px solid rgba(44,86,171,.12)}
+.upload-preview{width:160px;aspect-ratio:3/4;height:auto;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#dce9ff,#ffe2c9);display:grid;place-items:center;color:#526581;font-size:12px;text-align:center;border:1px solid rgba(44,86,171,.12)}
 .upload-preview img{width:100%;height:100%;object-fit:cover}
 .upload-side{display:grid;align-content:start;gap:10px;padding:14px;border-radius:18px;background:linear-gradient(145deg,#f5f8ff,#fff6ee);border:1px dashed #bccce2}
 .upload-side strong{font-size:13px;color:#0b2060}.upload-side small{font-size:11.5px;color:#667894;line-height:1.55}
@@ -61,8 +61,8 @@ body.news-admin-open .public-news-section{display:none}
 .manage-thumb{width:82px;height:70px;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,#dce9ff,#ffe2c9)}.manage-thumb img{width:100%;height:100%;object-fit:cover}
 .manage-item h4{font-size:15px;line-height:1.4;color:#0b2060;margin:0 0 4px}.manage-meta{font-size:11px;color:#7b8aa2;font-weight:700;margin-bottom:8px}.manage-actions{display:flex;flex-wrap:wrap;gap:8px}.manage-actions button{border:0;border-radius:10px;padding:9px 12px;font-size:11px;font-weight:800;cursor:pointer}.edit-btn{background:#edf4ff;color:#0b2060}.delete-btn{background:#8b1d1d;color:#fff}.empty-manage{padding:26px;border-radius:18px;background:#f8fbff;border:1px dashed #cad6ea;text-align:center;color:#6a7b95;font-size:13px}
 .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.news-card{height:470px;border-radius:24px;overflow:hidden;background:#fff;border:1px solid rgba(44,86,171,.13);box-shadow:0 20px 46px rgba(11,32,96,.10);display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}.news-card:hover{transform:translateY(-7px);box-shadow:0 29px 62px rgba(11,32,96,.16)}
-.news-card-image{height:200px;flex:0 0 200px;overflow:hidden;background:linear-gradient(145deg,#dce9ff,#ffe2c9)}.news-card-image img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}.news-card:hover .news-card-image img{transform:scale(1.06)}
+.news-card{height:auto;min-height:860px;border-radius:24px;overflow:hidden;background:#fff;border:1px solid rgba(44,86,171,.13);box-shadow:0 20px 46px rgba(11,32,96,.10);display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}.news-card:hover{transform:translateY(-7px);box-shadow:0 29px 62px rgba(11,32,96,.16)}
+.news-card-image{width:100%;aspect-ratio:9/16;height:auto;flex:0 0 auto;overflow:hidden;background:linear-gradient(145deg,#dce9ff,#ffe2c9)}.news-card-image img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}.news-card:hover .news-card-image img{transform:scale(1.06)}
 .news-card-body{padding:20px 21px 18px;display:flex;flex-direction:column;min-height:0;flex:1}.news-card-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:11px}.news-type{display:inline-flex;padding:7px 10px;border-radius:999px;background:#edf4ff;color:#0b2060;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.news-date{color:#7b8aa2;font-size:11px;font-weight:700}.news-card h3{font-size:20px;line-height:1.28;color:#0b2060;margin-bottom:10px;min-height:51px}.news-scroll-content{font-size:13.4px;line-height:1.68;color:#5b6c88;overflow-y:auto;padding-right:8px;white-space:pre-wrap;flex:1;scrollbar-width:thin;scrollbar-color:#f5821f #edf4ff}.news-scroll-content::-webkit-scrollbar{width:6px}.news-scroll-content::-webkit-scrollbar-track{background:#edf4ff;border-radius:99px}.news-scroll-content::-webkit-scrollbar-thumb{background:#f5821f;border-radius:99px}
 .news-empty{grid-column:1/-1;min-height:320px;padding:42px;border-radius:25px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,rgba(225,237,255,.97),rgba(255,231,209,.96));border:1px solid rgba(52,91,170,.18);box-shadow:0 22px 52px rgba(11,32,96,.10)}.news-empty-icon{width:78px;height:78px;border-radius:24px;display:grid;place-items:center;margin:0 auto 18px;background:linear-gradient(145deg,#0b2060,#3978e0);color:#fff;font-size:28px;box-shadow:0 16px 34px rgba(11,32,96,.22)}.news-empty h3{font-size:27px;color:#0b2060;margin-bottom:8px}.news-empty p{max-width:620px;color:#5b6c88;font-size:14px}
 .modal-backdrop{position:fixed;inset:0;background:radial-gradient(circle at 18% 16%,rgba(57,120,224,.22),transparent 32%),radial-gradient(circle at 84% 82%,rgba(245,130,31,.20),transparent 30%),rgba(4,14,42,.72);backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;padding:24px;z-index:60}.modal-backdrop.is-open{display:flex;animation:adminBackdropIn .24s ease both}
@@ -177,6 +177,27 @@ body.news-admin-open .public-news-section{display:none}
   .news-page .products-hero .container > div:first-child{width:calc(100vw - 32px)!important}
   .news-page .admin-hero-btn{min-width:78px!important;padding:8px 12px!important;font-size:11px!important}
 }
+
+/* News image frame — fixed 3:4 ratio with visible border and padding */
+.news-card-image{
+  width:100%;
+  height:auto!important;
+  flex:0 0 auto!important;
+  aspect-ratio:3 / 4;
+  padding:20px;
+  border:1px solid rgba(44,86,171,.18);
+  background:#fff;
+  overflow:hidden;
+  box-sizing:border-box;
+}
+.news-card-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  border-radius:14px;
+  display:block;
+}
 </style>
 
 <style id="news-supabase-final-styles">
@@ -195,6 +216,29 @@ body.news-admin-open .public-news-section{display:none}
 @media(max-width:720px){.upload-row{grid-template-columns:1fr}.admin-grid{height:auto}.admin-column{min-height:600px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.admin-action-buttons{flex-wrap:wrap!important}.form-actions{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="assets/css/responsive.css">
+
+<style id="news-three-four-final">
+.news-card-image{aspect-ratio:3/4!important;height:auto!important;flex:0 0 auto!important;padding:20px!important;border:1px solid rgba(44,86,171,.18)!important;background:#fff!important;box-sizing:border-box!important}
+.news-card-image img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important}
+.news-card{height:auto!important;min-height:860px!important}
+@media(max-width:1100px){.news-card{min-height:780px!important}}
+@media(max-width:840px){.news-card{min-height:0!important}.news-card-image{max-height:none!important}}
+</style>
+
+<style id="news-detail-full-image-final">
+/* Read Full Update page: show the complete uploaded image without cropping */
+.news-detail-page .detail-cover{
+  width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  display:block!important;
+  padding:20px!important;
+  background:#fff!important;
+  box-sizing:border-box!important;
+}
+</style>
 </head>
 <body class="news-page">
 <nav class="site-nav"><div class="container nav-inner"><a class="brand" href="index.html"><img src="assets/images/logo.webp" alt="Therm-X Innovations"></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button><ul class="nav-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Our Services</a></li><li><a class="active" href="news.html">News &amp; Updates</a></li><li><a href="contact.html">Contact</a></li></ul><div class="nav-actions"><a class="btn btn-primary" href="contact.html">Request Brochure</a></div></div></nav>
@@ -208,7 +252,7 @@ body.news-admin-open .public-news-section{display:none}
           <form id="admin-news-form">
             <div class="upload-row">
               <div class="upload-preview" id="image-preview">Image preview</div>
-              <div class="upload-side"><strong>Upload News Image</strong><small>Choose a landscape image for the news card. Large images are compressed automatically.</small><label class="image-trigger">Choose Image<input id="news-image" type="file" accept="image/*"></label></div>
+              <div class="upload-side"><strong>Upload News Image</strong><small>Choose a 3:4 portrait image (recommended 900 × 1200 px). Large images are compressed automatically.</small><label class="image-trigger">Choose Image<input id="news-image" type="file" accept="image/*"></label></div>
             </div>
             <div class="form-grid">
               <div class="field"><label for="news-type">News Type</label><select id="news-type" required><option value="">Select a type</option><option>Product Update</option><option>Installation Update</option><option>Service Announcement</option><option>Technical Insight</option><option>Testing Activity</option><option>Rental Update</option><option>Company News</option><option>Others</option></select></div>
